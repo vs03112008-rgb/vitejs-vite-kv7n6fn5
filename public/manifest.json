@@ -1,0 +1,17 @@
+{
+  "short_name": "Photos",
+  "name": "Google Photos",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Google_Photos_icon_%282020%29.svg/512px-Google_Photos_icon_%282020%29.svg.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "display": "standalone",
+  "orientation": "portrait"
+}
